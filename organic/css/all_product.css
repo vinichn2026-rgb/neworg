@@ -1,0 +1,67 @@
+        :root {
+            --sidebar-width: 260px;
+            --primary-grey: #2d3436;
+            --light-grey: #f8f9fa;
+            --accent-green: #4caf50;
+        }
+        body { font-family: 'Poppins', sans-serif; background-color: #f1f2f6; overflow-x: hidden; }
+
+        /* Sidebar Styling */
+        .sidebar {
+            width: var(--sidebar-width);
+            height: 100vh;
+            position: fixed;
+            background: var(--primary-grey);
+            color: white;
+            padding-top: 20px;
+            transition: all 0.3s;
+        }
+        .sidebar-brand { padding: 20px; font-size: 1.5rem; font-weight: bold; border-bottom: 1px solid #444; }
+        .sidebar-brand i { color: var(--accent-green); }
+        .nav-link { 
+            color: #bdc3c7; 
+            padding: 15px 25px; 
+            display: flex; 
+            align-items: center; 
+            transition: 0.3s;
+        }
+        .nav-link i { margin-right: 15px; width: 20px; }
+        .nav-link:hover, .nav-link.active { background: #3d4648; color: white; border-left: 4px solid var(--accent-green); }
+
+        /* Main Content */
+        .main-content { margin-left: var(--sidebar-width); padding: 30px; }
+        .top-nav { 
+            background: white; 
+            padding: 15px 30px; 
+            margin-bottom: 30px; 
+            border-radius: 10px; 
+            display: flex; 
+            justify-content: space-between; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        /* Stat Cards */
+        .stat-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 4px solid var(--accent-green);
+        }
+        .stat-icon { font-size: 2.5rem; color: #dfe6e9; }
+        .stat-info h3 { margin: 0; font-weight: 700; }
+        .stat-info p { margin: 0; color: #636e72; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; }
+
+        /* Tables */
+        .table-container {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .status-badge { padding: 5px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 600; }
+        .status-paid { background: #e8f5e9; color: #2e7d32; }
+        .status-pending { background: #fff3e0; color: #ef6c00; }
